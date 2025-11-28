@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities and overrides */
+:root{
+  --primary-500: #4CAF50;
+  --primary-400: #8BC34A;
+  --dark-900: #1B5E20;
+  --accent-300: #AED581;
+}
+
+/* small helper for site */
+.site-cta { @apply rounded-full px-4 py-2 font-semibold }

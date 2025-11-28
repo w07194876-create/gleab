@@ -1,0 +1,46 @@
+{
+  "site_title": "Gleab Skills Training Institute",
+  "home": {
+    "tagline": "Empowering Skills. Transforming Futures.",
+    "intro": "We offer competency-based, hands-on training across technical, vocational and digital fields to prepare graduates for real-world careers and entrepreneurship.",
+    "cta_enrol_text": "Enroll Now",
+    "cta_prospectus_text": "Download Prospectus",
+    "featured": [
+      {"label":"Students trained","value":"2000+"},
+      {"label":"Partner organisations","value":"60+"},
+      {"label":"Accredited courses","value":"25"},
+      {"label":"Learning style","value":"Practical"}
+    ]
+    ,
+    "hero_image": null,
+    "gallery": [],
+    "accreditations": []
+  },
+  "admissions": {
+    "intro": "Clear steps to apply and entry requirements.",
+    "fees": "Fees vary by course — contact admissions for details.",
+    "apply_instructions": "Choose a course, complete the online form and attend an interview if required."
+  },
+  "impact": {
+    "students_trained": "2,340",
+    "partners": "145",
+    "placement_rate": "78%",
+    "community_projects": "400+",
+    "testimonials": [
+      {"text":"The practical modules gave our hires the skills to start productive work immediately.","author":"Regional Manager, TechWorks"},
+      {"text":"My new job at a digital agency was possible because of the portfolio and mentor support I received.","author":"Graduate"}
+    ]
+  },
+  "contact": {
+    "address": "123 Gleab Avenue, Citytown",
+    "phone": "+1 (555) 123-4567",
+    "email": "info@gleab.org",
+    "hours": "Mon–Fri, 08:00–17:00"
+  },
+  "about": {
+    "mission":"To equip learners with industry-relevant competencies and practical experience that unlock employment and entrepreneurial opportunities.",
+    "vision":"A thriving workforce and flourishing communities empowered through inclusive, high-quality vocational and digital skills training.",
+    "founder_message":"Our goal is to close the skills gap by offering practical, learner-centred programs that directly translate into jobs and businesses. We work closely with industry partners to keep our training relevant.",
+    "core_values": ["Practical impact","Quality & integrity","Partnership & inclusion","Continuous learning"]
+  }
+}

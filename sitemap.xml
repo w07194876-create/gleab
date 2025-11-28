@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>http://localhost:8000/</loc></url>
+  <url><loc>http://localhost:8000/about.php</loc></url>
+  <url><loc>http://localhost:8000/courses.php</loc></url>
+  <url><loc>http://localhost:8000/admissions.php</loc></url>
+  <url><loc>http://localhost:8000/news.php</loc></url>
+  <url><loc>http://localhost:8000/impact.php</loc></url>
+  <url><loc>http://localhost:8000/contact.php</loc></url>
+</urlset>

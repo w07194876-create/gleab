@@ -1,0 +1,13 @@
+{
+  "name": "gleab-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build:css": "npx tailwindcss -i ./src/css/main.css -o ./assets/css/main-built.css --minify",
+    "watch:css": "npx tailwindcss -i ./src/css/main.css -o ./assets/css/main-built.css --watch",
+    "start": "php -S localhost:8000 -t ."
+  },
+  "devDependencies": {
+    "tailwindcss": "latest"
+  }
+}
